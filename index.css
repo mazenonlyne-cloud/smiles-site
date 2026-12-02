@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sun: #FFC93C;
+  --sun-soft: #FFF3B0;
+  --paper: #FFF9E8;
+  --berry: #E63946;
+  --berry-dark: #C92533;
+  --sky: #2A9DFF;
+  --sky-dark: #1788E8;
+  --mint: #2EC4A6;
+  --purple: #7B61FF;
+  --ink: #2B2620;
+  --muted: #6B6257;
+  --surface: #FFFFFF;
+  --card-border: #FFE08A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #FFF6D8;
+    --surface: #FFFFFF;
+    --ink: #2B2620;
+    --muted: #6B6257;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Nunito', system-ui, sans-serif; }
+.font-display { font-family: 'Fredoka', 'Nunito', system-ui, sans-serif; }
+.dotted-bg {
+  background-color: var(--sun-soft);
+  background-image: radial-gradient(#FFD95E 2.2px, transparent 2.2px);
+  background-size: 28px 28px;
+}
+.wavy { border-radius: 999px; }
+.card-shadow { box-shadow: 0 8px 0 rgba(43,38,32,.08), 0 14px 28px rgba(43,38,32,.08); }

@@ -1,18 +1,17 @@
 import React from "react";
 import { Car, Heart, Gift, Sparkles, Clapperboard, Users, Star, MapPin, Clock, Phone, MessageCircle, Mail, CalendarCheck, Scissors, Camera } from "lucide-react";
-import photo1 from "./img-u7531633237877249814-1.jpg";
-import photo2 from "./img-u7531633237877249814-2.jpg";
-import photo3 from "./img-u7531633237877249814-3.jpg";
-import photo4 from "./img-u7531633237877249814-4.jpg";
-import photo5 from "./img-u7531633237877249814-5.jpg";
-import photo6 from "./img-u7531633237877249814-6.jpg";
-import photo7 from "./img-u7531633237877249814-7.jpg";
-import photo8 from "./img-u7531633237877249814-8.jpg";
-import photo9 from "./img-u7531633237877249814-9.jpg";
-import photo10 from "./img-u7531633237877249814-10.jpg";
-import storefront from "./img-u7531635186006662620-1.jpg";
-import storefrontWide from "./img-u7531635846713736810-1.png";
-
+import photo1 from "./9ec4f00247f6c733-img-u7531633237877249814-1.jpg";
+import photo2 from "./71278ff0862da396-img-u7531633237877249814-2.jpg";
+import photo3 from "./505cedd4fd5c2c85-img-u7531633237877249814-3.jpg";
+import photo4 from "./9db164bb900ff7de-img-u7531633237877249814-4.jpg";
+import photo5 from "./c88e84c32f9b422c-img-u7531633237877249814-5.jpg";
+import photo6 from "./80a6e06d7ee7e474-img-u7531633237877249814-6.jpg";
+import photo7 from "./1c3bb01c169405d9-img-u7531633237877249814-7.jpg";
+import photo8 from "./6e9bdb4c3c795bf9-img-u7531633237877249814-8.jpg";
+import photo9 from "./84d74944fd110a6d-img-u7531633237877249814-9.jpg";
+import photo10 from "./ad4ff3a4c8aa0a61-img-u7531633237877249814-10.jpg";
+import storefront from "./b5bce031118f16f9-img-u7531635186006662620-1.jpg";
+import storefrontWide from "./e2fcd803c4b046f5-img-u7531635846713736810-1.png";
 const why = [
   { icon: Car, color: "#E63946", bg: "#FFE1E4", title: "Red Race Car Chairs", text: "Little drivers climb in, buckle up, and actually look forward to haircut day." },
   { icon: Heart, color: "#2A9DFF", bg: "#DDF0FF", title: "No-Tears Promise", text: "Gentle pacing, clear explanations, and plenty of patience for wiggles and worries." },
